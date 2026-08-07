@@ -1,0 +1,15 @@
+<script>
+
+const executarOperacao = (a, b, operacao) => {
+    return operacao(a, b);
+}
+
+const somar = (a, b) => a + b;
+const subtrair = (a, b) => a - b;
+const multiplicar = (a, b) => a * b;
+
+console.log("o resultado da soma é: ", executarOperacao(5, 3, somar));
+console.log("o resultado da subtração é: ", executarOperacao(5, 3, subtrair));
+console.log("o resultado da multiplicação é: ", executarOperacao(5, 3, multiplicar));
+
+</script>

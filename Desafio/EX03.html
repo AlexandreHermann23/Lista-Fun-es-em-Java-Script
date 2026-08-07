@@ -1,0 +1,14 @@
+<script>
+
+const criarSaudacao = (saudacaoBase) => {
+    return function(nome) {
+        return `${saudacaoBase}, ${nome}!`;
+    }
+}
+const BomDia = criarSaudacao("Bom dia");
+const BoaTarde = criarSaudacao("Boa tarde");
+
+console.log(BomDia("Alexandre"));
+console.log(BoaTarde("Maria"));
+
+</script>
